@@ -1,0 +1,432 @@
+
+/* ========================================
+   GABRIEL RODRIGUES POZZA
+   IDENTIDADE VISUAL - ADVOCACIA
+======================================== */
+
+:root {
+    --navy: #101d32;
+    --navy-dark: #0a1424;
+    --navy-light: #1b2d48;
+    --gold: #c5a46d;
+    --gold-light: #dfc89f;
+    --white: #ffffff;
+    --light: #f5f4f0;
+    --text: #424956;
+    --muted: #aeb6c2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: 0 auto;
+}
+
+/* CABEÇALHO */
+
+.header {
+    background: var(--navy-dark);
+    border-bottom: 1px solid rgba(197, 164, 109, 0.25);
+    padding: 22px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.logo-name {
+    color: var(--white);
+    font-size: 20px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.logo-subtitle {
+    color: var(--gold);
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.navigation a {
+    color: #e2e5ea;
+    transition: color 0.3s;
+}
+
+.navigation a:hover {
+    color: var(--gold);
+}
+
+.navigation .nav-contact {
+    border: 1px solid var(--gold);
+    padding: 10px 18px;
+    color: var(--gold);
+}
+
+/* APRESENTAÇÃO PRINCIPAL */
+
+.hero {
+    background:
+        linear-gradient(110deg, rgba(10, 20, 36, 0.98), rgba(16, 29, 50, 0.94));
+    color: var(--white);
+    padding: 115px 0;
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--gold);
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.15;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-text > p {
+    color: #c3cad4;
+    font-size: 16px;
+    max-width: 590px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 23px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+}
+
+.button-gold {
+    background: var(--gold);
+    color: var(--navy-dark);
+}
+
+.button-gold:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+}
+
+.button-outline {
+    border: 1px solid var(--gold);
+    color: var(--white);
+}
+
+.button-outline:hover {
+    background: rgba(197, 164, 109, 0.12);
+}
+
+/* ELEMENTO DECORATIVO */
+
+.hero-decoration {
+    border-left: 1px solid rgba(197, 164, 109, 0.5);
+    padding: 35px;
+    text-align: center;
+}
+
+.hero-decoration span {
+    display: block;
+    font-size: 170px;
+    line-height: 1;
+    color: var(--gold);
+    opacity: 0.9;
+}
+
+.decoration-line {
+    width: 55px;
+    height: 2px;
+    background: var(--gold);
+    margin: 0 auto 25px;
+}
+
+.hero-decoration p {
+    color: var(--white);
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.hero-decoration small {
+    display: block;
+    color: var(--gold);
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+/* APRESENTAÇÃO */
+
+.about-preview {
+    padding: 95px 0;
+    text-align: center;
+}
+
+.about-preview h2,
+.practice-preview h2,
+.contact-preview h2 {
+    font-size: 38px;
+    font-weight: normal;
+    color: var(--navy);
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.about-preview p {
+    max-width: 760px;
+    margin: 0 auto 25px;
+}
+
+/* LINK DE TEXTO */
+
+.text-link {
+    display: inline-block;
+    color: #947343;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.text-link:hover {
+    color: var(--navy);
+}
+
+/* ÁREAS DE ATUAÇÃO */
+
+.practice-preview {
+    background: var(--light);
+    padding: 95px 0;
+}
+
+.practice-preview h2 {
+    margin-bottom: 45px;
+}
+
+.practice-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.practice-card {
+    background: var(--white);
+    padding: 30px 24px;
+    border-bottom: 3px solid var(--gold);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.practice-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(16, 29, 50, 0.08);
+}
+
+.card-number {
+    display: block;
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.practice-card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.practice-card p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* CONTATO */
+
+.contact-preview {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 90px 0;
+}
+
+.contact-preview h2 {
+    color: var(--white);
+}
+
+.contact-preview p {
+    color: #c3cad4;
+    margin-bottom: 30px;
+}
+
+/* RODAPÉ */
+
+.footer {
+    background: var(--navy-dark);
+    color: #b8c0cc;
+    text-align: center;
+    padding: 45px 0;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.footer-brand strong {
+    color: var(--white);
+    letter-spacing: 2px;
+    font-size: 15px;
+}
+
+.footer-brand span {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 10px;
+}
+
+.copyright {
+    margin-top: 15px;
+    margin-bottom: 12px;
+}
+
+.footer a {
+    color: var(--gold);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .navigation {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .hero-decoration {
+        display: none;
+    }
+
+    .practice-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header-content {
+        flex-direction: column;
+    }
+
+    .navigation {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 75px 0;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .button {
+        text-align: center;
+    }
+
+    .about-preview,
+    .practice-preview {
+        padding: 65px 0;
+    }
+
+    .about-preview h2,
+    .practice-preview h2,
+    .contact-preview h2 {
+        font-size: 29px;
+    }
+
+    .practice-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-preview {
+        padding: 65px 0;
+    }
+}
